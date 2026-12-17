@@ -1,0 +1,130 @@
+/* ===== ESTILS DE TOT EL JOC ===== */
+
+/* Lletra Andika: fàcil de llegir per als petits */
+@font-face { font-family: Andika; src: url("../fonts/andika-400.woff2"); }
+@font-face { font-family: Andika; src: url("../fonts/andika-700.woff2"); font-weight: bold; }
+
+/* Colors del joc (es fan servir a tot arreu amb var(--nom)) */
+:root {
+    --fons: #F5F1E8;
+    --paper: #FFFDF7;
+    --verd: #7C8B52;
+    --terra: #C8A27A;
+    --groc: #D9A55B;
+    --vermell: #B9735A;
+    --blau: #8FA5AE;
+    --text: #4A4036;
+}
+
+/* Pàgina */
+body {
+    margin: 0;
+    background: var(--fons);
+    color: var(--text);
+    font-family: Andika, sans-serif;
+    font-size: 26px;
+    text-align: center;
+}
+main { padding: 20px; }
+h1 { font-size: 44px; margin: 10px; }
+.gran { font-size: 60px; color: var(--verd); }
+img { max-width: 100%; }
+
+/* Barra de dalt: TORNAR, títol, llavors, animal i ajuda */
+.capcalera { display: flex; align-items: center; gap: 15px; padding: 10px 20px; }
+.titol { flex: 1; font-weight: bold; margin: 0; }
+.llavors { background: #F5E3C3; padding: 5px 15px; border-radius: 30px; font-weight: bold; }
+.avatar { width: 60px; height: 60px; border-radius: 50%; background: var(--paper); }
+
+/* Botons (també els enllaços que fan de botó) */
+.boto {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 8px;
+    border: none;
+    border-radius: 20px;
+    background: var(--verd);
+    color: white;
+    font: bold 26px Andika, sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+}
+.gegant { font-size: 44px; padding: 20px 60px; }
+.suau { background: #EAE2D2; color: var(--text); }
+.groc { background: var(--groc); }
+.vermell { background: var(--vermell); }
+.ajuda { background: var(--blau); border-radius: 50%; padding: 10px 22px; }
+
+/* Graella de targetes (classes, alumnes, bancals, botiga...) */
+.graella { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 20px; }
+.targeta {
+    display: inline-block;
+    width: 170px;
+    padding: 15px;
+    background: var(--paper);
+    border: 3px solid #D8CDB9;
+    border-radius: 25px;
+    color: var(--text);
+    font: bold 22px Andika, sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+}
+.targeta img { width: 120px; display: block; margin: auto; }
+.classe { font-size: 60px; padding: 40px 15px; }
+.emoji { display: block; font-size: 70px; }
+.tancada, .comprat { opacity: .5; }
+.bancal { background: #EEDFCB; }
+
+/* En Cargolet i la seva bafarada */
+.cargolet { width: 240px; cursor: pointer; }
+.cargolet.petit { width: 130px; }
+.bafarada { display: inline-block; background: var(--paper); padding: 10px 25px; border-radius: 30px; border: 3px solid #D8CDB9; }
+.bafarada button { font-size: 24px; border: none; background: none; cursor: pointer; }
+.instruccio { display: flex; align-items: center; justify-content: center; gap: 10px; }
+
+/* Animació de saltar quan l'infant encerta */
+.salta { animation: salta .6s; }
+@keyframes salta { 50% { transform: translateY(-40px); } }
+
+/* Barra de progrés de l'hort */
+.barra { width: 60%; height: 25px; margin: auto; background: #EAE2D2; border-radius: 20px; overflow: hidden; }
+.barra span { display: block; height: 100%; background: var(--verd); }
+.millores img { width: 80px; }
+.estrelles { font-size: 60px; margin: 0; }
+
+/* Minijocs */
+#progres { font-size: 30px; color: var(--verd); margin: 0; }
+.opcions { display: flex; justify-content: center; gap: 25px; margin: 20px; }
+.opcio {
+    min-width: 130px;
+    padding: 15px;
+    background: var(--paper);
+    border: 4px solid #D8CDB9;
+    border-radius: 25px;
+    font: bold 40px Andika, sans-serif;
+    color: var(--text);
+    cursor: pointer;
+}
+.opcio img { width: 140px; display: block; }
+.opcio:disabled { opacity: .7; }
+.triat { border-color: var(--verd); background: #DDE3C6; }
+.safata { font-size: 60px; background: #EEDFCB; border-radius: 30px; padding: 20px; letter-spacing: 15px; }
+.fruita { width: 180px; }
+.cicle span { display: inline-block; padding: 10px 20px; background: #DDE3C6; border-radius: 20px; }
+.cistella.vermell { background: #E8B4A6; }
+.cistella.groc { background: #F2D58A; }
+.cistella.verd { background: #C3D49A; }
+
+/* Tremolor quan la resposta no és bona */
+.malament { animation: tremola .4s; border-color: var(--vermell); }
+@keyframes tremola { 25% { transform: translateX(-10px); } 75% { transform: translateX(10px); } }
+
+/* Login i panell docent */
+.login { width: 400px; }
+.login label { display: block; margin: 15px 0; }
+.login input { width: 90%; font-size: 24px; padding: 8px; }
+.error { color: var(--vermell); }
+.taula { margin: 20px auto; border-collapse: collapse; font-size: 20px; background: var(--paper); }
+.taula th, .taula td { border: 1px solid #D8CDB9; padding: 6px 10px; }
+.taula th img { width: 45px; }
+.revisar { background: #F3D3C8; }

@@ -1,0 +1,38 @@
+{
+    "docents": [
+        {
+            "usuari": "mestra.i3",
+            "nom": "Mestra d'I3",
+            "grups": [
+                "I3"
+            ],
+            "contrasenya": "$2y$10$SQUHlD231fZrlLX8LWC2Fe6qeKmB0I.sHlh7i8aEtsj1VIpf.\/BYG"
+        },
+        {
+            "usuari": "mestra.i4",
+            "nom": "Mestra d'I4",
+            "grups": [
+                "I4"
+            ],
+            "contrasenya": "$2y$10$GOP621mUTvRe76yi3n9eBeImZl8DvpReqQEjxCqAuHqdr4HBrOlNm"
+        },
+        {
+            "usuari": "mestra.i5",
+            "nom": "Mestra d'I5",
+            "grups": [
+                "I5"
+            ],
+            "contrasenya": "$2y$10$1un3mcY8SJHkSqK6\/BzVxexYjaeJPoxo9i6GQiJ\/.\/D4uCBX\/Njde"
+        },
+        {
+            "usuari": "coordinacio",
+            "nom": "Coordinació",
+            "grups": [
+                "I3",
+                "I4",
+                "I5"
+            ],
+            "contrasenya": "$2y$10$pOnAbc9uxl1NmqdzCCMwXu80xywHcJfO6PuiK2KVn8S9R4CBQDu2W"
+        }
+    ]
+}
